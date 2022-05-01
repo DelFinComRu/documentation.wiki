@@ -15,3 +15,5 @@ Linux Debian 8+
 CPU 2 Core 2.00 Mgz 
 RAM 2 GB 
 HDD/SSD 128 GB
+
+[Создание документов](https://github.com/DelFinComRu/documentation/wiki/Создание-документов)
